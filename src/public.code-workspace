@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "public",
+			"path": "../../solve/pksri-site/public"
+		},
+		{
+			"name": "pksri-split",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
